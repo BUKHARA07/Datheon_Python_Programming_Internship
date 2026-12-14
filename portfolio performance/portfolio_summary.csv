@@ -1,0 +1,6 @@
+Ticker,Security,Shares,Avg Cost,Current Price,Invested Capital,Market Value,Gain/Loss
+AAPL,Apple Inc.,10,165.00,189.50,1650.00,1895.00,245.00
+MSFT,Microsoft,5,380.00,415.20,1900.00,2076.00,176.00
+ADBE,Adobe Inc.,4,510.00,495.80,2040.00,1983.20,-56.80
+AMD,Advanced Micro Devices,15,140.00,162.40,2100.00,2436.00,336.00
+TOTAL,,,,,7690.00,8390.20,700.20
